@@ -25,6 +25,7 @@ AWS_POLLY_REGION
 ```
 
 #### No Activity Ping
-Configure the activity settings to determine when your bot should prompt the user to respond. The activity config dictates the timing and frequency of these prompts, ensuring a seamless interaction with the user.
+Configure the activity settings to determine when your bot should prompt the user to respond. The activity config dictates the timing and frequency of these prompts, ensuring a seamless interaction with the user. See the [no activity ping](https://github.com/dimagi/open-chat-studio/wiki/No-Activity-Ping) page for more information.
+
 #### Agents
 See the LangChain page on [Agents](https://docs.langchain.com/docs/components/agents/).
