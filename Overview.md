@@ -1,6 +1,3 @@
-Welcome to the open-chat-studio wiki!
-
-
 ## Quick Overview
 Building a bot requires setting up an `Experiment`. An experiment brings together various features and information that ultimately dictates the behavior and knowlege of the bot. The most basic experiment consists of only a prompt.
 
