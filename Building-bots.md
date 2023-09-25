@@ -13,14 +13,18 @@ If you have specific material that you want your bot to draw knowledge from, you
 The safety layer allows you to review user or bot messages to determine their safety. You can specify a prompt that will be used to assess the safety of the content. If the content is deemed unsafe, the bot will be prompted to formulate an appropriate response.
 
 #### Synthetic voice
-You can specify a synthetic voice for your bot. To set this up, make sure to configure the following environment variables:
+This allows your bot to use a synthetic voice when responding to voice notes, provided that the user's communication channel supports them. Otherwise, the bot will respond with text.
+
+[AWS Polly](https://aws.amazon.com/polly/) is currently only supported.
+To set up a synthetic voice for your bot, you'll need to configure the following environment variables:
 
 ```Shell
 AWS_POLLY_ACCESS_KEY_ID
 AWS_POLLY_SECRET_KEY
 AWS_POLLY_REGION
 ```
-This allows your bot to use a synthetic voice when responding to voice notes, provided that the user's communication channel supports them. Otherwise, the bot will respond with text.
+
+
 
 
 #### No Activity Ping
