@@ -5,7 +5,7 @@ Building a bot requires setting up an `Experiment`. An experiment brings togethe
 This serves as the initial instruction for your bot. A prompt can be as simple as "You are a helpful assistant".
 
 #### Temperature
-The temperature parameter influences the randomness of your bot's responses. For a detailed explanation of how to use and fine-tune the temperature parameter, check out [this article.](https://www.coltsteele.com/tips/understanding-openai-s-temperature-parameter)
+The temperature parameter influences the randomness of your bot's responses. For a detailed explanation of how to use and fine-tune the temperature parameter, check out [this article.](https://www.coltsteele.com/tips/understanding-openai-s-temperature-parameter), but the default value should be fine for most use-cases.
 #### Source Material
 If you have specific material that you want your bot to draw knowledge from, you can create source material within your experiment. This allows your bot to answer questions and provide information based on the content you provide.
 
