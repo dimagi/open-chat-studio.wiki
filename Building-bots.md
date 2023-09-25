@@ -14,16 +14,7 @@ If you have specific material that you want your bot to draw knowledge from, you
 The safety layer allows you to review user or bot messages to determine their safety. You can specify a prompt that will be used to assess the safety of the content. If the content is deemed unsafe, the bot will be prompted to formulate an appropriate response.
 
 #### Synthetic voice
-This allows your bot to use a synthetic voice when responding to voice notes, provided that the user's communication channel supports them. Otherwise, the bot will respond with text.
-
-Only [AWS Polly](https://aws.amazon.com/polly/) is currently supported.
-To set up a synthetic voice for your bot, you'll need to configure the following environment variables:
-
-```Shell
-AWS_POLLY_ACCESS_KEY_ID
-AWS_POLLY_SECRET_KEY
-AWS_POLLY_REGION
-```
+This allows your bot to use a synthetic voice when responding to voice notes, provided that the user's communication channel supports them. Otherwise, the bot will respond with text. See the [synthetic voices](https://github.com/dimagi/open-chat-studio/wiki/Synthetic-voices) page for more information.
 
 #### No Activity Ping
 Configure the activity settings to determine when your bot should prompt the user to respond. The activity config dictates the timing and frequency of these prompts, ensuring a seamless interaction with the user. See the [no activity ping](https://github.com/dimagi/open-chat-studio/wiki/No-Activity-Ping) page for more information.
