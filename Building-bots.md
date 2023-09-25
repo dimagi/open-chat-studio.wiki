@@ -15,7 +15,7 @@ The safety layer allows you to review user or bot messages to determine their sa
 #### Synthetic voice
 This allows your bot to use a synthetic voice when responding to voice notes, provided that the user's communication channel supports them. Otherwise, the bot will respond with text.
 
-[AWS Polly](https://aws.amazon.com/polly/) is currently only supported.
+Only [AWS Polly](https://aws.amazon.com/polly/) is currently supported.
 To set up a synthetic voice for your bot, you'll need to configure the following environment variables:
 
 ```Shell
@@ -23,9 +23,6 @@ AWS_POLLY_ACCESS_KEY_ID
 AWS_POLLY_SECRET_KEY
 AWS_POLLY_REGION
 ```
-
-
-
 
 #### No Activity Ping
 Configure the activity settings to determine when your bot should prompt the user to respond. The activity config dictates the timing and frequency of these prompts, ensuring a seamless interaction with the user.
