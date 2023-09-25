@@ -6,8 +6,9 @@ This serves as the initial instruction for your bot. A prompt can be as simple a
 
 #### Temperature
 The temperature parameter influences the randomness of your bot's responses. For a detailed explanation of how to use and fine-tune the temperature parameter, check out [this article.](https://www.coltsteele.com/tips/understanding-openai-s-temperature-parameter), but the default value should be fine for most use-cases.
+
 #### Source Material
-If you have specific material that you want your bot to draw knowledge from, you can create source material within your experiment. This allows your bot to answer questions and provide information based on the content you provide.
+If you have specific material that you want your bot to draw knowledge from, you can create source material within your experiment. This allows your bot to answer questions and provide information based on the content you provide. To allow the bot to utilize the source material, you need to include the `{source_material}` key in your prompt where you want the source material to be included.
 
 #### Safety Layer
 The safety layer allows you to review user or bot messages to determine their safety. You can specify a prompt that will be used to assess the safety of the content. If the content is deemed unsafe, the bot will be prompted to formulate an appropriate response.
