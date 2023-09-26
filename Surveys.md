@@ -6,7 +6,7 @@ Surveys are useful for getting feedback from participants on a specific bot or e
 - Get and share the public link with people
 
 ### Create pre- and/or post survey forms
-Go to [Google Forms](https://docs.google.com/forms) and add your questions. In order to link a particular participant, session and experiment with a specific form, you'll need to include a question for "Participant ID", "Session ID" and "Experiment ID".
+Go to [Google Forms](https://docs.google.com/forms) and create your form. In order to link a particular participant, session and experiment with a specific form, you'll need to include questions for "Participant ID", "Session ID" and "Experiment ID".
 ![image](https://github.com/dimagi/open-chat-studio/assets/64970009/8ddd6a59-64ae-4533-a08d-3c60fe123df7)
 
 From here, click on the 3 dots in the top right corner and go to "Get Prefilled Link". Now fill in the fields that you want prefilled. In this case, "Participant ID", "Session ID" and "Experiment ID".
