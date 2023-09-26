@@ -11,6 +11,7 @@ Go to [Google Forms](https://docs.google.com/forms) and create your form. In ord
 ![image](https://github.com/dimagi/open-chat-studio/assets/64970009/8ddd6a59-64ae-4533-a08d-3c60fe123df7)
 
 From here, click on the 3 dots in the top right corner and go to "Get Prefilled Link". Now fill in the fields that you want prefilled. In this case, "Participant ID", "Session ID" and "Experiment ID".
+
 ![image](https://github.com/dimagi/open-chat-studio/assets/64970009/5036f326-81ed-4a1b-b31d-78ed1d089331)
 When you click on "Get Link", you'll get a link that looks something like:
 
