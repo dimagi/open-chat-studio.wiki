@@ -1,5 +1,5 @@
 # Overview
-Experiment Channels allow users to interact with experiments through an external channel like Telegram or WhatsApp. When setting up an experiment channel in the admin dashboard, the user will be able link an experiment to this channel. Simply creating the channel should active it and allow forwarded messages to reach the experiment (see the section below on specific actions that happens when a channel is created or updated). Channel messages are forwarded to the server to the path `<your-domain>/channels/<your-channel>`.
+Experiment Channels allow users to interact with experiments through an external channel like Telegram or WhatsApp. Simply creating the channel should active it and allow forwarded messages to reach the configured experiment (see the section below on specific actions that happens when a channel is created or updated). Channel messages are forwarded to the server to the path `<your-domain>/channels/<your-channel>`.
 
 # Supported Channels
 ## Web
