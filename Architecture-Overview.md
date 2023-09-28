@@ -1,6 +1,7 @@
 # A high level overview of the Architecture
 
-![image](https://github.com/dimagi/open-chat-studio/assets/64970009/a4328685-4d12-4787-830b-5210d26bc173)
+![image](https://github.com/dimagi/open-chat-studio/assets/64970009/7810db42-a84c-4c33-af0e-dc763a2f601e)
+
 
 ### Ad hoc bot messages
 These are messages that originates from
