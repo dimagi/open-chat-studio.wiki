@@ -1,5 +1,3 @@
-# A high level overview of the Architecture
-
 ![image](https://github.com/dimagi/open-chat-studio/assets/64970009/7810db42-a84c-4c33-af0e-dc763a2f601e)
 
 
