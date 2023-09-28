@@ -6,7 +6,7 @@ Experiment Channels allow users to interact with experiments through an external
 This refers to the chat view in the web UI. Web channels are created automatically for new experiments and hidden from the admin dashboard, since no user interaction is required to maintain these.
 
 ## Telegram
-Adding a Telegram channel requires an active Telegram bot. In the channel's creation form, you'll need to add your bot token in the `extra_data` field. Note that this is a JSON field, so the final value of this field should look like
+Integrating Telegram requires that you add the TELEGRAM_SECRET_TOKEN environment variable with a secret value. This value can be anything. You'll also need a Telegram bot and its token. In the channel's creation form, you'll need to add your bot token in the `extra_data` field. Note that this is a JSON field, so the final value of this field should look like
 
 ```json
 {"bot_token": "your token here"}
