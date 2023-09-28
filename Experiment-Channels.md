@@ -16,19 +16,19 @@ When the channel is saved, this token is used to register a webhook at Telegram 
 ## Whatsapp
 Adding a WhatsApp channel requires you to have a Twilio account and WhatsApp number. Once you have this, you need to complete these three steps:
 
-### 1. Add the environment variables
+#### 1. Add the environment variables
 You need to add these environment variables for this integration to work:
 - TWILIO_ACCOUNT_SID
 - TWILIO_AUTH_TOKEN
 
-### 2. Add the channel on OpenChatStudio
+#### 2. Add the channel on OpenChatStudio
 In the ExperimentChannel creation form, choose the `whatsapp` platform and change the value of the `extra_data` field to look like
 
 ```json
 {"number": "+12345678910"}
 ```
 
-### 3. Configure Twilio to forward messages to this number
+#### 3. Configure Twilio to forward messages to this number
 Go to the `Develop` tab in your Twilio account, then go to `Messaging` -> `Senders` -> `WhatsApp Sender`. From here you can configure it to forward messages to your server via webhooks.  The final webhook URL should look like
 
 > https://<your-domain>/channels/whatsapp/incoming_message
