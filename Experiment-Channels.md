@@ -1,3 +1,9 @@
+# Table of Contents
+1. [Overview](#Overview)
+2. [Web](#Web)
+3. [Telegram](#Telegram)
+4. [Whatsapp](#Whatsapp)
+
 # Overview
 Experiment Channels allow users to interact with experiments through an external channel like Telegram or WhatsApp. Simply creating the channel should active it and allow forwarded messages to reach the configured experiment (see the section below on specific actions that happens when a channel is created or updated). Extenal channel messages are forwarded to the server on the `<your-domain>/channels/<your-channel>` path.
 
