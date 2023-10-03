@@ -18,7 +18,7 @@ To forward Telegram messages to your local environment you can use a tool like [
 
 > webhook_url = f"https://332c-102-182-68-203.ngrok-free.app/channels/telegram/{experiment_channel.external_id}"
 
-## Whatsapp
+## WhatsApp
 Adding a WhatsApp channel requires you to have a Twilio account and WhatsApp number. Once you have this, you need to complete these three steps:
 
 #### 1. Add the environment variables
