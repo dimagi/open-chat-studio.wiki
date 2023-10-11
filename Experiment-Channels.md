@@ -11,7 +11,7 @@ Integrating Telegram requires that you add the TELEGRAM_SECRET_TOKEN environment
 ```json
 {"bot_token": "your token here"}
 ```
-When the channel is saved, this token is used to register a webhook at Telegram so that new messages to this bot will be forward to the server.
+When the channel is saved, this token is used to register a webhook at Telegram so that new messages to this bot will be forward to the server. Note that if Telegram tried to send a message to your server and failed, it will back off for a bit after retrying.
 
 #### Note to developers
 To forward Telegram messages to your local environment you can use a tool like [ngrok](https://ngrok.com/). Be sure to update [this line](https://github.com/dimagi/open-chat-studio/blob/ff1c1a7bb09ca83031ddc0da69a2e02fc3ec3d71/apps/channels/models.py#L43) to point to the provided ngrok address.Example:
