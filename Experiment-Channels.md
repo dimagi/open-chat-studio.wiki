@@ -14,11 +14,7 @@ Integrating Telegram requires that you add the TELEGRAM_SECRET_TOKEN environment
 When the channel is saved, this token is used to register a webhook at Telegram so that new messages to this bot will be forward to the server.
 
 #### Note to developers
-To forward Telegram messages to your local environment you can use a tool like [ngrok](https://ngrok.com/). Be sure to update [this line](https://github.com/dimagi/open-chat-studio/blob/ff1c1a7bb09ca83031ddc0da69a2e02fc3ec3d71/apps/channels/models.py#L43) to point to the provided ngrok address.Example:
-
-> webhook_url = f"https://332c-102-182-68-203.ngrok-free.app/channels/telegram/{experiment_channel.external_id}"
-
-Once you've harcoded the webhook_url, you can continue to create your telegram channel, or if you already created it, just save it again. This will register the working webhook at Telegram's side. Note that if Telegram tried to send a message to your server and failed, it will back off for a bit after retrying.
+To expose your dev server to the public, you can use the `invoke runserver` command with the `--public` flag. For this to work, you need to have [ngrok](https://ngrok.com/) installed on your machine.
 
 ## WhatsApp
 Adding a WhatsApp channel requires you to have a Twilio account and WhatsApp number. Once you have this, you need to complete these three steps:
