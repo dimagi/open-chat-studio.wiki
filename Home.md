@@ -1,6 +1,6 @@
-Welcome to the open-chat-studio wiki!
+This has moved to https://dimagi.atlassian.net/wiki/spaces/OCS/overview
 
-# Table of Contents
+# Archive
 - [High Level Architecture Overview](https://github.com/dimagi/open-chat-studio/wiki/High-Level-Architecture-Overview)
 - [Building Bots](https://github.com/dimagi/open-chat-studio/wiki/Building-bots)
 - [Experiment Channels](https://github.com/dimagi/open-chat-studio/wiki/Experiment-Channels)
