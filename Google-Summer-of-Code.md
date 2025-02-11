@@ -22,3 +22,5 @@ Open Chat Studio is a platform for building conversational AI applications. This
 - More control over attachment handling and configuration for developers.
 - Enhanced user experience by allowing the bot to handle different types of media and output formats.
 - A more flexible Open Chat Studio that caters to diverse use cases, from customer support to creative content generation.
+
+Issue: https://github.com/dimagi/open-chat-studio/issues/1137
