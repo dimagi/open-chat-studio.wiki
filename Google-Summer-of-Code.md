@@ -24,3 +24,32 @@ Open Chat Studio is a platform for building conversational AI applications. This
 - A more flexible Open Chat Studio that caters to diverse use cases, from customer support to creative content generation.
 
 Issue: https://github.com/dimagi/open-chat-studio/issues/1137
+
+---
+
+## AI Help Integration for Open Chat Studio
+
+This project aims to integrate AI-powered help functionality into the Open Chat Studio (OCS) platform for web users. The goal is to provide users with intelligent, context-sensitive assistance that enhances their experience, whether they need help writing code, troubleshooting issues, or navigating the platform’s documentation.
+
+The project will involve the following key areas:
+
+1. **Global AI Provider Integration**: A key component of the project is the integration of a global AI provider that will serve as the primary help resource for users across the platform. This will be separate from the per-team LLM (Large Language Model) providers currently used in OCS. An alternative approach to consider is providing an admin view, allowing team-specific AI providers to be selected.
+
+2. **Help Bot Framework**: A basic framework will be developed to make it easy to implement and use a "help bot" within the product. This framework will ensure that the help bot is integrated seamlessly across the platform and can provide context-aware assistance.
+
+3. **UI Toolkit for Help Bot Exposure**: To expose the help bot functionality on the platform’s user interface, a UI toolkit will be developed. This toolkit may consider using existing solutions like the [[Open Chat Studio Widget](https://www.npmjs.com/package/open-chat-studio-widget)](https://www.npmjs.com/package/open-chat-studio-widget) to provide a general-purpose, easily deployable bot interface.
+
+**Use Cases**:
+
+- **Code Assistance**: The help bot will assist users in writing code for specific languages such as Python and Node.js, offering examples and debugging help.
+- **Node-Specific Help in Pipelines**: The bot will provide context-specific help for users working with Node in pipelines, offering insights into common tasks and best practices.
+- **General Help with Documentation**: The help bot will provide answers to general questions by referencing the platform’s documentation, making it easier for users to find the information they need.
+
+**Expected Outcomes**:
+
+- A seamless AI-powered help bot integrated into the OCS platform.
+- Flexible AI provider management with options for global and team-specific configurations.
+- Improved user experience with an easy-to-use interface for accessing help on demand.
+- Enhanced platform utility, offering help with coding, troubleshooting, and documentation navigation.
+
+Issue: https://github.com/dimagi/open-chat-studio/issues/1135
