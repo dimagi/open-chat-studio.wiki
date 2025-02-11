@@ -1,57 +1,67 @@
-Spend your summer doing something exciting and valuable for the open-source community, and join Google Summer of Code. Read more about how the program works on [this page](https://summerofcode.withgoogle.com/).
-
-## Announcements
-
-Please subscribe [this discussion](https://github.com/dimagi/open-chat-studio/discussions/1174) and check it regularly for important announcements. 
-
-## Prerequisite task
-
-We require one pull request sent to our Open Chat Studio repository from each potential GSoC contributor before accepting participation for GSoC. We would like to see if you know how to code, use git and GitHub, and your coding style. To fulfill this requirement, please:
-
-1. Visit the [Open Chat Studio Good First Issues board](https://github.com/orgs/dimagi/projects/3/views/1?filterQuery=label%3A%22good+first+issue%22).
-2. Select one of the unassigned tickets and comment on it with `.take`.
-3. Discuss the solution with the Open Chat Studio developers.
-4. Implement it according to the [OCS contribution guide](https://github.com/dimagi/open-chat-studio/blob/master/CONTRIBUTING.md).
-5. If you encounter any issues reach out on the discussion forum.
-5. Create a new pull request with your work.
-6. Wait for the review and eventual merge.
-
-Please note the above task is mandatory. However, we reserve the right to review and merge only the selected PRs. Not merging or closing your PR doesn't change your chances of being accepted for GSoC.
-
-## Application Template
-
-Your application should consist of the following parts:
-1. About you
-    1. Your full name
-    2. Your university/current enrollment
-    3. The timezone you live in
-    4. Short bio
-    5. Your experience in programming (especially Python & Django)
-2. About the project
-    1. What is your choice?
-    2. Why did you choose this specific idea?
-    3. How much time do you plan to invest in the project? 
-    4. Provide an abstract of the solution
-    5. Provide a detailed timeline of how you want to implement the project (include the main points you want to cover and dates)
-3. General questions
-    1. How do you know Open Chat Studio?
-    2. What do you know about Open Chat Studio? 
-    3. Have you already contributed to the Open Chat Studio project? (please include links)
-    4. How could you apply it to your professional development?
-    5. Describe any other career development plan you have for the summer in addition to GSoC.
-    6. Why should we pick you?
-4. Tasks
-    1. Link to your pull request (for the prerequisite task – the top part of this document), even if it is already merged or closed
-
-Proposal examples can be found [here](https://google.github.io/gsocguides/student/proposal-example-1) and [here](https://google.github.io/gsocguides/student/proposal-example-2). Please get in touch with us early to discuss your application with the mentor.
-
-# Projects for 2025
-
-Here’s a project description tailored for Google Summer of Code:
+**Spend your summer contributing to open-source, gain valuable experience, and make a real impact with Google Summer of Code (GSoC)!**  
+If you're passionate about conversational AI and want to enhance the Open Chat Studio platform, this is the perfect opportunity for you. Read more about the program on [this page](https://summerofcode.withgoogle.com/).
 
 ---
 
-## Enhancing Attachment Support and Configuration in Open Chat Studio
+## Announcements
+Stay informed by subscribing to [this discussion](https://github.com/dimagi/open-chat-studio/discussions/1174). Make sure to check it regularly for important updates and announcements throughout the program.
+
+---
+
+## Prerequisite Task (Required)
+Before applying for GSoC, you must complete a prerequisite task by submitting a pull request (PR) to the Open Chat Studio repository. This helps us evaluate your coding skills, familiarity with Git/GitHub, and overall coding style. Follow the steps below to complete this task:
+
+1. Visit the [Open Chat Studio Good First Issues board](https://github.com/orgs/dimagi/projects/3/views/1?filterQuery=label%3A%22good+first+issue%22).
+2. Choose an unassigned issue and comment `.take` to claim it.
+3. Discuss your solution with the Open Chat Studio developers.
+4. Implement the fix according to the [OCS contribution guide](https://github.com/dimagi/open-chat-studio/blob/master/CONTRIBUTING.md).
+5. If you run into any issues, feel free to ask on the discussion forum.
+6. Create a new PR with your work.
+7. Wait for feedback and review. Your PR may be merged once it passes the review process.
+
+Please note, completing this task is mandatory. While we may not merge all PRs, rest assured that your contribution will be reviewed and appreciated. The goal is to assess your ability to contribute to the project.
+
+---
+
+## Application Template
+Your application should include the following:
+
+### 1. About You
+- Full name
+- University and current enrollment
+- Timezone
+- Short bio
+- Programming experience (especially in Python & Django)
+
+### 2. About the Project
+- Your chosen project
+- Why you chose this specific project
+- Estimated time commitment for the project
+- Abstract of your proposed solution
+- A detailed timeline with key milestones (include expected dates)
+
+### 3. General Questions
+- How did you learn about Open Chat Studio?
+- What do you know about Open Chat Studio?
+- Have you contributed to Open Chat Studio before? (please include links)
+- How will this project contribute to your professional development?
+- What other career development plans do you have for the summer besides GSoC?
+- Why should we select you for this project?
+
+### 4. Tasks
+- Provide the link to your pull request for the prerequisite task (even if it has been merged or closed).
+
+For proposal examples, check out [this guide](https://google.github.io/gsocguides/student/proposal-example-1) and [this one](https://google.github.io/gsocguides/student/proposal-example-2). Don’t hesitate to reach out to us early to discuss your application with the mentor.
+
+---
+
+## Projects for 2025
+
+Here are some exciting projects for GSoC 2025:
+
+---
+
+### Enhancing Attachment Support and Configuration in Open Chat Studio
 
 Open Chat Studio is a platform for building conversational AI applications. This project focuses on enhancing the flexibility and functionality of the platform by enabling broader support for attachments and improving bot settings for managing uploads. Key features to be developed include:
 
@@ -70,11 +80,11 @@ Open Chat Studio is a platform for building conversational AI applications. This
 - Enhanced user experience by allowing the bot to handle different types of media and output formats.
 - A more flexible Open Chat Studio that caters to diverse use cases, from customer support to creative content generation.
 
-Issue: https://github.com/dimagi/open-chat-studio/issues/1137
+Issue: [Link to GitHub Issue](https://github.com/dimagi/open-chat-studio/issues/1137)
 
 ---
 
-## AI Help Integration for Open Chat Studio
+### AI Help Integration for Open Chat Studio
 
 This project aims to integrate AI-powered help functionality into the Open Chat Studio (OCS) platform for web users. The goal is to provide users with intelligent, context-sensitive assistance that enhances their experience, whether they need help writing code, troubleshooting issues, or navigating the platform’s documentation.
 
@@ -99,18 +109,21 @@ The project will involve the following key areas:
 - Improved user experience with an easy-to-use interface for accessing help on demand.
 - Enhanced platform utility, offering help with coding, troubleshooting, and documentation navigation.
 
-Issue: https://github.com/dimagi/open-chat-studio/issues/1135
+Issue: [Link to GitHub Issue](https://github.com/dimagi/open-chat-studio/issues/1135)
 
 ---
 
-## Contribution guidelines
+## Contribution Guidelines
+Please review our [contribution guidelines](https://github.com/diamgi/open-chat-studio/blob/master/CONTRIBUTING.md) before submitting your work.
 
-Contribution guidelines can be found [here](https://github.com/diamgi/open-chat-studio/blob/master/CONTRIBUTING.md).
+---
 
-## Contact us
+## Contact Us
 
-1. Open Open Chat Studio [discussions tab](https://github.com/dimagi/open-chat-studio/discussions)
-2. Start [a new discussion](https://github.com/dimagi/open-chat-studio/discussions) by pushing the green button (if you cannot see the button, it means you're not logged in)
-3. Ask your question (please be aware everything you post there is publicly available)
+Have questions or need help? We're here to assist you! To get in touch:
 
-Please get in touch with us early to discuss your application with the mentor. Mentors will do their best to reply to all contributors.
+1. Visit the [Open Chat Studio Discussions tab](https://github.com/dimagi/open-chat-studio/discussions).
+2. Start [a new discussion](https://github.com/dimagi/open-chat-studio/discussions) by clicking the green "New Discussion" button (if you can't see the button, please log in).
+3. Post your question (remember, all discussions are publicly visible).
+
+Please reach out early so we can discuss your application with a mentor. Mentors will do their best to provide feedback and support throughout the process.
