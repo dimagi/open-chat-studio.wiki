@@ -113,6 +113,44 @@ Issue: [Link to GitHub Issue](https://github.com/dimagi/open-chat-studio/issues/
 
 ---
 
+Here’s a more detailed version of the task for your intern:  
+
+---
+
+### Track System Usage Metrics**  
+
+We need to track and analyze key usage metrics across our system to understand resource consumption, and improve visibility into system usage.
+
+#### **Key Metrics to Track**  
+
+1. **Token Usage for LLMs**  
+   - Track the number of input and output tokens used per request.  
+   - Break down usage by team, time period, chatbot, LLM provider and model.
+
+2. **Speech-to-Text (STT) & Text-to-Speech (TTS) Usage**  
+   - Log the duration of STT audio processed and words transcribed.  
+   - Track TTS output length (character count or duration).  
+   - Break down usage by team, time period, chatbot, and provider.
+
+3. **Messaging Input & Output**  
+   - Count messages sent and received.  
+   - Break down usage by team, time period, chatbot, and provider.
+
+#### **Deliverables**  
+
+- **Data Mode Design**  
+  - Design the data models necessary for storing this information bearing in mind that it should make it easy to analyze the data.
+
+- **Implement usage recording**
+  - Update the OCS code with the data models
+  - Design and implement the services necessary for recording the usage
+
+- **Basic Analysis & Reporting**  
+  - Create a basic dashboard for team based metrics.
+  - Update the admin dashboard to include basic using metrics.
+
+---
+
 ## Contribution Guidelines
 Please review our [contribution guidelines](https://github.com/diamgi/open-chat-studio/blob/master/CONTRIBUTING.md) before submitting your work.
 
