@@ -1,6 +1,5 @@
-This has moved to https://dimagi.github.io/open-chat-studio-docs/
-
-# Archive
-- [High Level Architecture Overview](https://github.com/dimagi/open-chat-studio/wiki/High-Level-Architecture-Overview)
+* Developer docs: https://docs.dev.openchatstudio.com
+* User docs: https://docs.openchatstudio.com
+- [Google Summer of Code](https://github.com/dimagi/open-chat-studio/wiki/Google-Summer-of-Code)
 
 
